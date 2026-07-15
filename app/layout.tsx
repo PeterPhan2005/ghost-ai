@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ghost AI",
-  description: "ghost AI",
+  title: "Ghost AI",
+  description: "Ghost AI",
 };
 
 export default function RootLayout({

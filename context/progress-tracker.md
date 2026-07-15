@@ -5,33 +5,45 @@ change.
 
 ## Current Phase
 
-- [e.g. Not started / In progress / Complete]
+- Complete
 
 ## Current Goal
 
-- [What you are building right now]
+- Design-system foundation is aligned with the latest `ui-context.md`.
 
 ## Completed
 
-- None yet.
+- Configured shadcn/ui for Next.js and Tailwind CSS v4.
+- Added Button, Card, Dialog, Input, Tabs, Textarea, and ScrollArea primitives.
+- Installed Lucide icons and the generated shadcn dependencies.
+- Added the reusable `cn()` class-merging helper.
+- Applied the dark theme globally with dark native browser controls.
+- Verified lint, TypeScript, production build, component imports, and `cn()` behavior.
+- Added every documented workspace, text, accent, and state color token with matching Tailwind utilities.
+- Added Geist Sans and Geist Mono as `--font-geist-sans` and `--font-geist-mono`.
+- Remapped shadcn primitives to the dark technical-workspace palette and depth-based radii.
+- Re-verified ESLint, TypeScript, the production build, and the complete token map.
 
 ## In Progress
 
-- None yet.
+- None.
 
 ## Next Up
 
-- [First unit to build]
+- Begin the next feature specification.
 
 ## Open Questions
 
-- [Any unresolved product or technical decisions]
+- None.
 
 ## Architecture Decisions
 
-- [Decisions made that affect the system design or
-  data model — include why the decision was made]
+- Use shadcn/ui with Tailwind CSS v4 CSS variables so primitives share one theme contract.
+- Apply the dark palette and `color-scheme` at the document root so both app components and native controls render dark by default.
+- Keep generated `components/ui/*` files unmodified; app-wide customization belongs in theme tokens and composition layers.
+- Map shadcn semantic colors to the product tokens so generated primitives inherit the Ghost AI visual language without source edits.
+- Enforce depth-based primitive radii through stable shadcn `data-slot` hooks to preserve generated component files.
 
 ## Session Notes
 
-- [Context needed to resume work in the next session]
+- The design-system foundation matches the latest `context/ui-context.md`; the existing page and its button remain intact.

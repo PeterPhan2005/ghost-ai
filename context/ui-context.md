@@ -71,22 +71,3 @@ Default node color: `#1F1F1F` with `#EDEDED` text.
 ### Edge Style
 
 Smooth-step path with an arrow marker. Default edge color: `#f8fafc`. Stroke width is thin — edges are visually secondary to nodes.
-
-## Component Library
-
-- shadcn/ui on top of Tailwind. Components live
-in components/ui/. Use the CLI to add new components
-rather than writing from scratch.
-
-## Layout Patterns
-
-- Editor: full-viewport split with
-  left sidebar, center canvas, right sidebar
-- Sidebars: fixed width with border separator
-- Modals: centered overlay with backdrop blur
-- Navbar: top bar with bottom border
-
-## Icons
-
-- Lucide React. Stroke-based icons only. Sizes:
-h-4 w-4 for inline, h-5 w-5 for buttons.
